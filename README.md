@@ -2,10 +2,15 @@
 
 > **Final project for DATA 512: Human-Centered Data Science**, University of Washington (MS in Data Science), Autumn 2026. By Sundari Avanthikaa Srinivasan.
 
+## In short
+How much of the directing, writing and producing on films has been done by women, 1950 to 2020? Their share rose, then largely stalled in the mid-1990s; in the 2010s women held 11% of director, 14% of writer and 21% of producer credits with known gender (US films). A woman director or writer was associated with a 20 or 17 point higher chance of a film passing the Bechdel test, while the producer result depended on the sample. These are associations from volunteer-rated films, not causal effects.
+
 **Start here:** the full report is [`final_submission/who_gets_the_credit.ipynb`](final_submission/who_gets_the_credit.ipynb) ([PDF](final_submission/who_gets_the_credit.pdf)).
 
-**No data files are included in this repository**, including the pseudonymised tables and samples the report mentions. To re-run anything, download the two datasets from their sources (links in the report) into `data/raw/` and run `bash run_all.sh`.
-DATA 512 final project. Code for every step of the A5 research plan (`A5_research_plan.*`).
+**No data files are included in this repository**, including the pseudonymised tables and samples the report mentions. To re-run anything, download the two datasets from their sources (links in the report) as described under [Data](#data-downloaded-2026-12-01) and [Run it](#run-it).
+
+## Code
+Code for every step of the [research plan](A5_research_plan.pdf). The notebooks in [`final_submission/`](final_submission/README.md) have their own run steps.
 
 ## Run it
 ```bash
