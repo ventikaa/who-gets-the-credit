@@ -1,0 +1,18 @@
+dataset          role  decade  total  pct_unknown
+   K_US exec_producer    2010   4484        0.334
+  K_ALL exec_producer    2010   5521        0.356
+
+Overall % unknown by dataset/role:
+dataset  role         
+AMARAL   director         0.005
+         exec_producer    0.018
+         producer         0.009
+K_ALL    director         0.063
+         exec_producer    0.299
+         producer         0.239
+         writer           0.180
+K_US     director         0.049
+         exec_producer    0.269
+         producer         0.198
+         writer           0.157
+dtype: float64

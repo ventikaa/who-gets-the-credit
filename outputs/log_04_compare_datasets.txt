@@ -1,0 +1,37 @@
+Films: Kaggle US 4590, Amaral 12312, matched by IMDb id 2547
+    role                     scope  years  spearman_rho   p  mean_abs_diff_pp  mean_diff_pp_kaggle_minus_amaral  within_3pp  corr_diff_with_year
+director all films in each dataset     61         0.756 0.0             2.475                             0.464       0.656                0.364
+director        matched films only     60         0.983 0.0             0.388                             0.114       0.967                0.228
+producer all films in each dataset     62         0.899 0.0             2.268                            -0.209       0.677                0.096
+producer        matched films only     58         0.956 0.0             1.210                            -0.333       0.845               -0.271
+director Spearman(|gap|, % unknown in Kaggle): 0.26
+producer Spearman(|gap|, % unknown in Kaggle): 0.052
+          kaggle_credits  amaral_credits  name_matched  pct_of_kaggle_matched
+role                                                                         
+director            2711            2764          2688                  0.992
+producer            5588            5308          4914                  0.879
+
+director: confusion (rows=Kaggle, cols=Amaral)
+                  amaral:female  amaral:male  amaral:nonbinary  amaral:unknown
+kaggle:female               149            6                 0               0
+kaggle:male                   4         2456                 0               0
+kaggle:nonbinary              0            0                 0               0
+kaggle:unknown                3           70                 0               0
+
+producer: confusion (rows=Kaggle, cols=Amaral)
+                  amaral:female  amaral:male  amaral:nonbinary  amaral:unknown
+kaggle:female               659            5                 0               2
+kaggle:male                   8         3650                 0               2
+kaggle:nonbinary              0            0                 0               0
+kaggle:unknown              124          454                 0              10
+
+both roles: confusion (rows=Kaggle, cols=Amaral)
+                  amaral:female  amaral:male  amaral:nonbinary  amaral:unknown
+kaggle:female               808           11                 0               2
+kaggle:male                  12         6106                 0               2
+kaggle:nonbinary              0            0                 0               0
+kaggle:unknown              127          524                 0              10
+      role  matched_people  kappa_all_categories  kappa_both_known  both_known  disagree_when_both_known  exactly_one_unknown  both_unknown
+  director            2688                 0.771             0.966        2615                        10                   73             0
+  producer            4914                 0.659             0.988        4322                        13                  582            10
+both roles            7602                 0.685             0.984        6937                        23                  655            10

@@ -1,0 +1,4 @@
+role,matched_people,kappa_all_categories,kappa_both_known,both_known,disagree_when_both_known,exactly_one_unknown,both_unknown
+director,2688,0.7705739353628589,0.9655008641274951,2615,10,73,0
+producer,4914,0.6589656540716899,0.9884552620342787,4322,13,582,10
+both roles,7602,0.6849680971090372,0.9840872009935987,6937,23,655,10

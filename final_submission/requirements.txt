@@ -1,0 +1,8 @@
+pandas==2.3.3
+numpy
+scipy
+statsmodels==0.14.5
+scikit-learn
+matplotlib
+jupyter
+nbconvert

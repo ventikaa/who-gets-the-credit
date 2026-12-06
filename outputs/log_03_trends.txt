@@ -1,0 +1,64 @@
+         role  decade  known  credit_share  bound_lo  bound_hi  film_share  pct_unknown
+     director    1950    193         0.005     0.005     0.020       0.005        0.015
+     director    1960    159         0.006     0.006     0.042       0.007        0.036
+     director    1970    234         0.030     0.029     0.058       0.027        0.029
+     director    1980    472         0.047     0.045     0.082       0.047        0.037
+     director    1990    771         0.093     0.090     0.124       0.094        0.034
+     director    2000   1252         0.100     0.095     0.141       0.099        0.046
+     director    2010   1605         0.106     0.098     0.169       0.106        0.070
+     director    2020      2         0.000     0.000     0.000       0.000        0.000
+exec_producer    1950     15         0.067     0.048     0.333       0.056        0.286
+exec_producer    1960     29         0.000     0.000     0.293       0.000        0.293
+exec_producer    1970     90         0.033     0.025     0.275       0.031        0.250
+exec_producer    1980    354         0.056     0.044     0.271       0.066        0.227
+exec_producer    1990    888         0.159     0.133     0.293       0.229        0.160
+exec_producer    2000   2134         0.169     0.133     0.345       0.320        0.213
+exec_producer    2010   2988         0.181     0.120     0.454       0.349        0.334
+exec_producer    2020      3         0.000     0.000     0.250       0.000        0.250
+     producer    1950    183         0.016     0.014     0.159       0.017        0.145
+     producer    1960    179         0.011     0.010     0.132       0.014        0.123
+     producer    1970    284         0.032     0.026     0.219       0.036        0.193
+     producer    1980    620         0.115     0.098     0.245       0.145        0.147
+     producer    1990   1327         0.168     0.147     0.274       0.262        0.128
+     producer    2000   2652         0.193     0.156     0.345       0.352        0.188
+     producer    2010   3534         0.205     0.156     0.397       0.390        0.241
+     producer    2020      2         0.000     0.000     0.333       0.000        0.333
+       writer    1950    311         0.071     0.059     0.219       0.109        0.159
+       writer    1960    241         0.058     0.048     0.223       0.086        0.175
+       writer    1970    323         0.056     0.045     0.232       0.077        0.186
+       writer    1980    719         0.081     0.065     0.254       0.118        0.188
+       writer    1990   1197         0.134     0.115     0.254       0.188        0.139
+       writer    2000   1877         0.142     0.124     0.253       0.189        0.129
+       writer    2010   2368         0.144     0.120     0.289       0.189        0.169
+       writer    2020      2         0.000     0.000     0.333       0.000        0.333
+
+BIC-selected breakpoints:
+dataset          role  n_break       breaks  dBIC_vs_linear
+ AMARAL      director        1      (1996,)      -37.732386
+ AMARAL exec_producer        1      (1997,)      -27.244743
+ AMARAL      producer        1      (1998,)     -101.086315
+  K_ALL      director        1      (1995,)       -5.638781
+  K_ALL exec_producer        1      (1997,)      -20.270136
+  K_ALL      producer        1      (1995,)      -46.521168
+  K_ALL        writer        2 (1986, 1996)       -3.604357
+   K_US      director        1      (1995,)       -9.243747
+   K_US exec_producer        1      (1997,)      -20.311095
+   K_US      producer        1      (1995,)      -32.281027
+   K_US        writer        2 (1986, 1996)       -1.812841
+         role   segment  odds_ratio_per_decade  or_lo  or_hi  stalled_ci_includes_0  fitted_share_start  fitted_share_end
+     director 1950-1995                  2.104  1.597  2.772                  False               0.004             0.099
+     director 1995-2020                  1.032  0.878  1.213                   True               0.099             0.106
+       writer 1950-1986                  1.020  0.861  1.210                   True               0.065             0.070
+       writer 1986-1996                  2.392  1.674  3.419                  False               0.070             0.152
+       writer 1996-2020                  0.950  0.829  1.088                   True               0.152             0.137
+     producer 1950-1995                  2.107  1.775  2.501                  False               0.008             0.181
+     producer 1995-2020                  1.085  0.988  1.191                   True               0.181             0.213
+exec_producer 1950-1997                  2.537  1.805  3.565                  False               0.003             0.175
+exec_producer 1997-2020                  1.009  0.888  1.146                   True               0.175             0.178
+
+Rough check vs Celluloid Ceiling (top-250, 2024; not directly comparable):
+gender    female  known  this_data_2015_2020_pct  celluloid_ceiling_2024_pct
+role                                                                        
+director      56    495                     11.3                          16
+producer     268   1173                     22.8                          27
+writer       111    748                     14.8                          20

@@ -1,0 +1,63 @@
+films 4590; distinct director clusters 2231; films whose director directed >1 rated film: 70.1%
+Selection model (Amaral films -> rated): AUC 0.767; rated share 0.207
+IPW sample: 2547 films (1950-2011, in both files); weight range 0.28-3.66
+
+RQ3 odds ratios (95% CI):
+                                model         predictor    n  odds_ratio  or_lo  or_hi  se_logodds     p
+              A. Baseline (robust SE) ≥1 woman director 4590       2.655  1.941  3.633       0.160 0.000
+              A. Baseline (robust SE)   ≥1 woman writer 4590       2.188  1.783  2.686       0.105 0.000
+              A. Baseline (robust SE) ≥1 woman producer 4590       1.103  0.949  1.282       0.077 0.202
+         B. SEs clustered by director ≥1 woman director 4590       2.655  1.944  3.628       0.159 0.000
+         B. SEs clustered by director   ≥1 woman writer 4590       2.188  1.778  2.693       0.106 0.000
+         B. SEs clustered by director ≥1 woman producer 4590       1.103  0.942  1.290       0.080 0.223
+  C. + popularity & budget, clustered ≥1 woman director 4590       2.342  1.720  3.191       0.158 0.000
+  C. + popularity & budget, clustered   ≥1 woman writer 4590       2.202  1.791  2.708       0.106 0.000
+  C. + popularity & budget, clustered ≥1 woman producer 4590       1.171  0.999  1.373       0.081 0.051
+       D. Same films as E, unweighted ≥1 woman director 2547       2.196  1.442  3.343       0.214 0.000
+       D. Same films as E, unweighted   ≥1 woman writer 2547       1.768  1.354  2.309       0.136 0.000
+       D. Same films as E, unweighted ≥1 woman producer 2547       1.274  1.022  1.587       0.112 0.031
+E. Weighted for chance of being rated ≥1 woman director 2547       2.920  1.769  4.820       0.256 0.000
+E. Weighted for chance of being rated   ≥1 woman writer 2547       1.835  1.339  2.513       0.161 0.000
+E. Weighted for chance of being rated ≥1 woman producer 2547       1.389  1.095  1.763       0.121 0.007
+    F. Weighted + popularity & budget ≥1 woman director 2547       2.713  1.635  4.502       0.258 0.000
+    F. Weighted + popularity & budget   ≥1 woman writer 2547       1.858  1.362  2.535       0.159 0.000
+    F. Weighted + popularity & budget ≥1 woman producer 2547       1.413  1.110  1.797       0.123 0.005
+
+Wald tests of equal associations (H3: is writer > others?):
+                                model                               contrast  ratio_of_odds_ratios    lo    hi     p
+              A. Baseline (robust SE)   ≥1 woman director vs ≥1 woman writer                 1.213 0.804 1.832 0.357
+              A. Baseline (robust SE) ≥1 woman director vs ≥1 woman producer                 2.408 1.681 3.450 0.000
+              A. Baseline (robust SE)   ≥1 woman writer vs ≥1 woman producer                 1.985 1.519 2.592 0.000
+         B. SEs clustered by director   ≥1 woman director vs ≥1 woman writer                 1.213 0.801 1.838 0.361
+         B. SEs clustered by director ≥1 woman director vs ≥1 woman producer                 2.408 1.681 3.451 0.000
+         B. SEs clustered by director   ≥1 woman writer vs ≥1 woman producer                 1.985 1.515 2.599 0.000
+  C. + popularity & budget, clustered   ≥1 woman director vs ≥1 woman writer                 1.064 0.706 1.602 0.768
+  C. + popularity & budget, clustered ≥1 woman director vs ≥1 woman producer                 2.000 1.394 2.869 0.000
+  C. + popularity & budget, clustered   ≥1 woman writer vs ≥1 woman producer                 1.880 1.436 2.461 0.000
+E. Weighted for chance of being rated   ≥1 woman director vs ≥1 woman writer                 1.592 0.828 3.060 0.164
+E. Weighted for chance of being rated ≥1 woman director vs ≥1 woman producer                 2.101 1.196 3.692 0.010
+E. Weighted for chance of being rated   ≥1 woman writer vs ≥1 woman producer                 1.320 0.874 1.994 0.187
+    F. Weighted + popularity & budget   ≥1 woman director vs ≥1 woman writer                 1.460 0.760 2.807 0.256
+    F. Weighted + popularity & budget ≥1 woman director vs ≥1 woman producer                 1.920 1.088 3.390 0.024
+    F. Weighted + popularity & budget   ≥1 woman writer vs ≥1 woman producer                 1.315 0.875 1.977 0.188
+       D. Same films as E, unweighted   ≥1 woman director vs ≥1 woman writer                 1.242 0.718 2.147 0.439
+       D. Same films as E, unweighted ≥1 woman director vs ≥1 woman producer                 1.724 1.049 2.833 0.032
+       D. Same films as E, unweighted   ≥1 woman writer vs ≥1 woman producer                 1.388 0.970 1.987 0.073
+
+RQ2 improved agreement:
+                                  0              1          2              3
+role                       director       director   producer       producer
+scope                     all films  matched films  all films  matched films
+years                            61             60         62             58
+spearman_levels               0.756          0.983      0.899          0.956
+spearman_detrended             0.27          0.966      0.576          0.827
+spearman_changes               0.21          0.901      0.217          0.583
+changes_ci_lo                -0.161          0.763     -0.045          0.302
+changes_ci_hi                 0.526          0.978      0.465           0.76
+weighted_corr_levels          0.693          0.959      0.934          0.948
+weighted_mean_gap_pp          1.465          0.185     -0.147         -0.738
+gap_ci_lo                     0.307         -0.235     -0.541         -1.296
+gap_ci_hi                     2.623          0.606      0.247         -0.181
+weighted_mean_abs_gap_pp      2.875          0.617      1.589          1.474
+tost_p_pm2pp                  0.183            0.0        0.0            0.0
+tost_p_pm1pp                  0.784            0.0        0.0          0.179

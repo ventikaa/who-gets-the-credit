@@ -1,0 +1,9 @@
+# No data files in this repository: see DATA_GOVERNANCE.md
+data/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.zip
+speaker_notes.md
+A5_research_plan.docx
+A5_research_plan.html

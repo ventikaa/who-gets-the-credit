@@ -1,0 +1,9 @@
+Kaggle raw rows: 7279
+Kaggle duplicate IMDb ids dropped: 8
+Kaggle films 1950-2020: 6766
+Kaggle US-produced films in window: 4590
+Kaggle credits parsed: 47033; after once-per-person-per-role-per-film: 46290
+Amaral films (all years): 15425
+Amaral credits 1950-2011: 48385; after de-duplication: 48385
+Amaral films 1950-2011: 12312
+Download date (both datasets): 2026-12-01
